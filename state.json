@@ -1494,7 +1494,7 @@
     "commit": "754c76c719e6b356ad6622ab33fda0916b59b4cf",
     "package": "fontpkg-biryani",
     "path": "ofl/biryani",
-    "published": false,
+    "published": true,
     "version": "1.004"
   },
   "bitcount": {
@@ -3454,7 +3454,7 @@
     "commit": "12cb54fd45b72a3bc396c176a4d68ebf4d2548bc",
     "package": "fontpkg-forum",
     "path": "ofl/forum",
-    "published": false,
+    "published": true,
     "version": "1.000"
   },
   "fragmentmono": {
@@ -4861,7 +4861,7 @@
     "commit": "602a4528c0fca1b5e55251d325ed2364de98b38d",
     "package": "fontpkg-jura",
     "path": "ofl/jura",
-    "published": false,
+    "published": true,
     "version": "5.106"
   },
   "justanotherhand": {
@@ -9698,7 +9698,7 @@
     "commit": "2d425312a9921a713bc0e0bc5c9ba9a2684a4244",
     "package": "fontpkg-pt-mono",
     "path": "ofl/ptmono",
-    "published": false,
+    "published": true,
     "version": "1.001"
   },
   "ptsans": {
