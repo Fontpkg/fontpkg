@@ -262,7 +262,7 @@
     "commit": "7f95862b9cb3768158c16a4b347b3eb24a2bb7d3",
     "package": "fontpkg-alex-brush",
     "path": "ofl/alexbrush",
-    "published": false,
+    "published": true,
     "version": "1.111"
   },
   "alfaslabone": {
@@ -2201,7 +2201,7 @@
     "commit": "bb1acf2c48cfcd043d61bfa8fea277d5f2920d0c",
     "package": "fontpkg-chelsea-market",
     "path": "ofl/chelseamarket",
-    "published": false,
+    "published": true,
     "version": "1.000"
   },
   "chenla": {
@@ -12050,7 +12050,7 @@
     "commit": "9a3205d36be4b49614f5c60c8138a9033082a203",
     "package": "fontpkg-vazirmatn",
     "path": "ofl/vazirmatn",
-    "published": false,
+    "published": true,
     "version": "33.003"
   },
   "vendsans": {
@@ -12372,7 +12372,7 @@
     "commit": "0fd4dcae4d9ad9f211ccda48f7cdba5862de8c70",
     "package": "fontpkg-yeseva-one",
     "path": "ofl/yesevaone",
-    "published": false,
+    "published": true,
     "version": "2.000"
   },
   "yesteryear": {
