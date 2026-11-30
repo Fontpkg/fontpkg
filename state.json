@@ -1932,11 +1932,11 @@
     "version": "1.002"
   },
   "calsans": {
-    "commit": "56d4d35214aed95b7ad8aca44b5f2a929cea1c2b",
+    "commit": "704d64321cb82eaf1aa89f8304108bf181075eb6",
     "package": "fontpkg-cal-sans",
     "path": "ofl/calsans",
     "published": false,
-    "version": "1.000"
+    "version": "2.020"
   },
   "cambay": {
     "commit": "a89629fcf3e2228357a751cc37c6e1fc10cb3f32",
@@ -2380,11 +2380,11 @@
     "version": "1.000"
   },
   "commissioner": {
-    "commit": "a764429612eae0f01a7807860d870d36df365864",
+    "commit": "0cdff3043b36f1df70b1ccc69e8fde0e77c09ebb",
     "package": "fontpkg-commissioner",
     "path": "ofl/commissioner",
     "published": true,
-    "version": "1.001"
+    "version": "1.012"
   },
   "concertone": {
     "commit": "d59eea9b3bad0f33c7407c530f8acc9ce754fac5",
@@ -3885,11 +3885,11 @@
     "version": "1.000"
   },
   "golostext": {
-    "commit": "3d2fa82220501471e8ef41446c144b4e19a64aa7",
+    "commit": "5b0008f66d0b9e26cbb7576913205683cee92509",
     "package": "fontpkg-golos-text",
     "path": "ofl/golostext",
     "published": true,
-    "version": "2.004"
+    "version": "2.005"
   },
   "googlesanscode": {
     "commit": "4455c51f929b234ebd3d7452c66a420b33815a1d",

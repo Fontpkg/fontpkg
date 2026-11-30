@@ -5789,17 +5789,16 @@
     "package": "fontpkg-cal-sans",
     "slug": "cal-sans",
     "styles": [
+      "italic",
       "normal"
     ],
-    "variable": false,
-    "version": "1.000",
+    "variable": true,
+    "version": "2.020",
     "weight_range": [
       400,
-      400
+      700
     ],
-    "weights": [
-      400
-    ]
+    "weights": []
   },
   "caladea": {
     "category": [
@@ -7211,7 +7210,7 @@
       "normal"
     ],
     "variable": true,
-    "version": "1.001",
+    "version": "1.012",
     "weight_range": [
       100,
       900
@@ -11754,7 +11753,7 @@
       "normal"
     ],
     "variable": true,
-    "version": "2.004",
+    "version": "2.005",
     "weight_range": [
       400,
       900
