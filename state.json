@@ -5736,7 +5736,7 @@
     "commit": "043f0552f84f1dc1da8232cc7c4778205eb1aad4",
     "package": "fontpkg-lustria",
     "path": "ofl/lustria",
-    "published": false,
+    "published": true,
     "version": "1.001"
   },
   "luxuriousroman": {
@@ -8529,7 +8529,7 @@
     "commit": "f900436cab542e2c97eab691c1c9f915b3ac270b",
     "package": "fontpkg-pathway-gothic-one",
     "path": "ofl/pathwaygothicone",
-    "published": false,
+    "published": true,
     "version": "1.003"
   },
   "patrickhand": {
@@ -8697,7 +8697,7 @@
     "commit": "a3e21ea23da1761817b62579d06f48b8a23cb8c3",
     "package": "fontpkg-playball",
     "path": "ofl/playball",
-    "published": false,
+    "published": true,
     "version": "1.010"
   },
   "playfair": {
@@ -10391,7 +10391,7 @@
     "commit": "22d2864a93effefe25c5a2349639ad035b7569ac",
     "package": "fontpkg-rubik-mono-one",
     "path": "ofl/rubikmonoone",
-    "published": false,
+    "published": true,
     "version": "2.000"
   },
   "rubikmoonrocks": {
