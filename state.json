@@ -794,7 +794,7 @@
     "commit": "146a7da4dc142fe976d6d932a17eaf271229f84e",
     "package": "fontpkg-arsenal",
     "path": "ofl/arsenal",
-    "published": false,
+    "published": true,
     "version": "2.000"
   },
   "arsenalsc": {
@@ -2390,7 +2390,7 @@
     "commit": "d59eea9b3bad0f33c7407c530f8acc9ce754fac5",
     "package": "fontpkg-concert-one",
     "path": "ofl/concertone",
-    "published": false,
+    "published": true,
     "version": "1.004"
   },
   "condiment": {
@@ -5183,7 +5183,7 @@
     "commit": "2e9b614e8f8b297b071bb1afad80bd44ffe1d85f",
     "package": "fontpkg-krub",
     "path": "ofl/krub",
-    "published": false,
+    "published": true,
     "version": "1.000"
   },
   "kufam": {
@@ -9845,7 +9845,7 @@
     "commit": "a115b67c7840b331e3d55da3099c0401fd3377d2",
     "package": "fontpkg-radio-canada",
     "path": "ofl/radiocanada",
-    "published": false,
+    "published": true,
     "version": "2.104"
   },
   "radiocanadabig": {
