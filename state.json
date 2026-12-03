@@ -1347,7 +1347,7 @@
     "commit": "cab16c411a65ab65cbbbdd43c1f460303f7aec68",
     "package": "fontpkg-berkshire-swash",
     "path": "ofl/berkshireswash",
-    "published": false,
+    "published": true,
     "version": "1.001"
   },
   "besley": {
@@ -2425,7 +2425,7 @@
     "commit": "116673eabf4cc59fa9207a6037672a4250d135ad",
     "package": "fontpkg-cookie",
     "path": "ofl/cookie",
-    "published": false,
+    "published": true,
     "version": "1.004"
   },
   "copse": {
@@ -4000,7 +4000,7 @@
     "commit": "1a23caab8c1b3538b1f835735f193188b18456b0",
     "package": "fontpkg-gruppo",
     "path": "ofl/gruppo",
-    "published": false,
+    "published": true,
     "version": "1.001"
   },
   "gudea": {
@@ -10769,7 +10769,7 @@
     "commit": "4f2f3d11986dc59712309fa3bea51796d662f050",
     "package": "fontpkg-sen",
     "path": "ofl/sen",
-    "published": false,
+    "published": true,
     "version": "2.000"
   },
   "sendflowers": {
