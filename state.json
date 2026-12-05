@@ -836,7 +836,7 @@
     "commit": "af440272f2128f09dd6a49afc1000e9386e43761",
     "package": "fontpkg-asap-condensed",
     "path": "ofl/asapcondensed",
-    "published": false,
+    "published": true,
     "version": "3.001"
   },
   "asar": {
@@ -4595,7 +4595,7 @@
     "commit": "2c8fd57b86b6c64cde01af3fbff070de37d93966",
     "package": "fontpkg-istok-web",
     "path": "ofl/istokweb",
-    "published": false,
+    "published": true,
     "version": "1.000"
   },
   "italiana": {
@@ -11959,7 +11959,7 @@
     "commit": "922e9d0aa593b9d3c8dc771aa9d703bd9a42b021",
     "package": "fontpkg-unica-one",
     "path": "ofl/unicaone",
-    "published": false,
+    "published": true,
     "version": "2.000"
   },
   "unifrakturcook": {
@@ -12127,7 +12127,7 @@
     "commit": "90cfeb96ed8561710309bfbd6fb00efb4eb02d41",
     "package": "fontpkg-volkhov",
     "path": "ofl/volkhov",
-    "published": false,
+    "published": true,
     "version": "1.010"
   },
   "vollkorn": {
