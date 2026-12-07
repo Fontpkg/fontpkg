@@ -17,7 +17,7 @@
     "commit": "a4d48cbf2294aff9277030dbe5a1e4245895ceba",
     "package": "fontpkg-abhaya-libre",
     "path": "ofl/abhayalibre",
-    "published": false,
+    "published": true,
     "version": "1.050"
   },
   "aboreto": {
@@ -2285,7 +2285,7 @@
     "commit": "b493742613f95cb92556f4d1397ef85423a7ce93",
     "package": "fontpkg-cinzel-decorative",
     "path": "ofl/cinzeldecorative",
-    "published": false,
+    "published": true,
     "version": "1.002"
   },
   "clickerscript": {
@@ -8655,7 +8655,7 @@
     "commit": "5659a7bca982322dd9f22b830872637f4ee548b3",
     "package": "fontpkg-pinyon-script",
     "path": "ofl/pinyonscript",
-    "published": false,
+    "published": true,
     "version": "1.008"
   },
   "pirataone": {
@@ -9712,7 +9712,7 @@
     "commit": "ca6afe077718b5aa3ad76195c067b4bc25042455",
     "package": "fontpkg-pt-sans-caption",
     "path": "ofl/ptsanscaption",
-    "published": false,
+    "published": true,
     "version": "2.004"
   },
   "ptsansnarrow": {
