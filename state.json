@@ -2985,7 +2985,7 @@
     "commit": "43c2c79dbe6f7c6ae0d66bb31c76f8f2b9901085",
     "package": "fontpkg-el-messiri",
     "path": "ofl/elmessiri",
-    "published": false,
+    "published": true,
     "version": "2.020"
   },
   "elmssans": {
@@ -5729,7 +5729,7 @@
     "commit": "0f370b3c04826ac8bcd2242445f147c128f40ee5",
     "package": "fontpkg-lusitana",
     "path": "ofl/lusitana",
-    "published": false,
+    "published": true,
     "version": "1.001"
   },
   "lustria": {
@@ -6310,7 +6310,7 @@
     "commit": "0eedf83a8d928569ebf8d0bb9a0f3c39708a08c3",
     "package": "fontpkg-monoton",
     "path": "ofl/monoton",
-    "published": false,
+    "published": true,
     "version": "1.000"
   },
   "monsieurladoulaise": {
@@ -11301,7 +11301,7 @@
     "commit": "2b94d2b437d31a5bb1d0d1a2cff3720fb26b0525",
     "package": "fontpkg-staatliches",
     "path": "ofl/staatliches",
-    "published": false,
+    "published": true,
     "version": "1.000"
   },
   "stacksansheadline": {
