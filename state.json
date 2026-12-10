@@ -661,7 +661,7 @@
     "commit": "3bc0c0ff6b36aa8edc19afb45c2b00a6305dae31",
     "package": "fontpkg-antonio",
     "path": "ofl/antonio",
-    "published": false,
+    "published": true,
     "version": "1.002"
   },
   "antonsc": {
@@ -3272,7 +3272,7 @@
     "commit": "6561675d8dd416738f4aacda67a92c5579aa2c7d",
     "package": "fontpkg-faustina",
     "path": "ofl/faustina",
-    "published": false,
+    "published": true,
     "version": "1.200"
   },
   "federant": {
@@ -3678,7 +3678,7 @@
     "commit": "d55645c5ab50b2990ccb890e4177b46c67e7cd4f",
     "package": "fontpkg-gelasio",
     "path": "ofl/gelasio",
-    "published": false,
+    "published": true,
     "version": "1.008"
   },
   "gemunulibre": {
@@ -10076,7 +10076,7 @@
     "commit": "0993e1b7a1d3457ac53ec32d161efcd9bd21c9df",
     "package": "fontpkg-reenie-beanie",
     "path": "ofl/reeniebeanie",
-    "published": false,
+    "published": true,
     "version": "1.000"
   },
   "rem": {
