@@ -2880,7 +2880,7 @@
     "commit": "b1555bf4f67e24c4b66953f5cc5d85c6c1fc912f",
     "package": "fontpkg-eater",
     "path": "ofl/eater",
-    "published": false,
+    "published": true,
     "version": "1.002"
   },
   "ebgaramond": {
@@ -3881,7 +3881,7 @@
     "commit": "0c832536b3503620da58ca4c9d78d8f78bb377cc",
     "package": "fontpkg-goldman",
     "path": "ofl/goldman",
-    "published": false,
+    "published": true,
     "version": "1.000"
   },
   "golostext": {
@@ -6065,7 +6065,7 @@
     "commit": "b0201d8c72b70aafed70938b523647ef1c8a57ed",
     "package": "fontpkg-merienda",
     "path": "ofl/merienda",
-    "published": false,
+    "published": true,
     "version": "2.001"
   },
   "merriweather": {
@@ -9593,7 +9593,7 @@
     "commit": "b716c77eeeff1d81278a91515ca03e0eda49e80d",
     "package": "fontpkg-pragati-narrow",
     "path": "ofl/pragatinarrow",
-    "published": false,
+    "published": true,
     "version": "1.010"
   },
   "praise": {
