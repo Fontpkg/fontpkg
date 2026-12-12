@@ -4189,7 +4189,7 @@
     "commit": "f2c91329e0903ac8caeed0a26e6fe2669745cf0d",
     "package": "fontpkg-hind-guntur",
     "path": "ofl/hindguntur",
-    "published": false,
+    "published": true,
     "version": "1.002"
   },
   "hindmadurai": {
@@ -7661,7 +7661,7 @@
     "commit": "0bc6c5b1c7d5ef1d7a652483df636b97f34dd59e",
     "package": "fontpkg-noto-sans-symbols",
     "path": "ofl/notosanssymbols",
-    "published": false,
+    "published": true,
     "version": "2.003"
   },
   "notosanssymbols2": {
@@ -7878,7 +7878,7 @@
     "commit": "82839fa8a5b6694014833dbc33188eeb07dff97a",
     "package": "fontpkg-noto-serif-bengali",
     "path": "ofl/notoserifbengali",
-    "published": false,
+    "published": true,
     "version": "3.000"
   },
   "notoserifdevanagari": {
@@ -9782,7 +9782,7 @@
     "commit": "1ef965c9cc05c847fa71c14f90b93e1e017e0e22",
     "package": "fontpkg-quantico",
     "path": "ofl/quantico",
-    "published": false,
+    "published": true,
     "version": "2.002"
   },
   "quattrocento": {
