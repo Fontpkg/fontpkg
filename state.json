@@ -2110,7 +2110,7 @@
     "commit": "5ae53b3f9aba806eef79804c41359bffe492da39",
     "package": "fontpkg-caveat-brush",
     "path": "ofl/caveatbrush",
-    "published": false,
+    "published": true,
     "version": "1.096"
   },
   "cedarvillecursive": {
@@ -3769,7 +3769,7 @@
     "commit": "db281614a7c30af84e03713696dc686804f8458d",
     "package": "fontpkg-gfs-didot",
     "path": "ofl/gfsdidot",
-    "published": false,
+    "published": true,
     "version": "1.000"
   },
   "gfsneohellenic": {
@@ -8487,7 +8487,7 @@
     "commit": "2602d8820bba2c699853ceb08b23034dda881a31",
     "package": "fontpkg-parisienne",
     "path": "ofl/parisienne",
-    "published": false,
+    "published": true,
     "version": "1.000"
   },
   "parkinsans": {
@@ -11133,7 +11133,7 @@
     "commit": "ffcc264ec04d40b112d327c7019e5e41594b585c",
     "package": "fontpkg-sorts-mill-goudy",
     "path": "ofl/sortsmillgoudy",
-    "published": false,
+    "published": true,
     "version": "3.101"
   },
   "sourcecodepro": {
