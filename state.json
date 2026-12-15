@@ -1305,7 +1305,7 @@
     "commit": "7a98a87ec2d11f6d78971166b30a2fcdec8544ab",
     "package": "fontpkg-belleza",
     "path": "ofl/belleza",
-    "published": false,
+    "published": true,
     "version": "1.003"
   },
   "bellota": {
@@ -2474,7 +2474,7 @@
     "commit": "cd4d5bdfa56560b97baff85c645d06e153ff9680",
     "package": "fontpkg-cormorant-infant",
     "path": "ofl/cormorantinfant",
-    "published": false,
+    "published": true,
     "version": "4.001"
   },
   "cormorantsc": {
@@ -3846,7 +3846,7 @@
     "commit": "79c966e2d56bce87a49ee41fc814f9bd4f3e8d47",
     "package": "fontpkg-gloria-hallelujah",
     "path": "ofl/gloriahallelujah",
-    "published": false,
+    "published": true,
     "version": "1.004"
   },
   "glory": {
@@ -8613,7 +8613,7 @@
     "commit": "8c7419c511f8592fa9268505bc9f360042008eff",
     "package": "fontpkg-petrona",
     "path": "ofl/petrona",
-    "published": false,
+    "published": true,
     "version": "2.001"
   },
   "phetsarath": {
