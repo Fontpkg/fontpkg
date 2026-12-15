@@ -2051,14 +2051,14 @@
     "version": "1.000"
   },
   "cascadiacode": {
-    "commit": "52404691d20695a0efac5bab31a485cd4f2983bf",
+    "commit": "c9d4864870826c61bae47a25369741102919fe12",
     "package": "fontpkg-cascadia-code",
     "path": "ofl/cascadiacode",
     "published": false,
     "version": "2407.024"
   },
   "cascadiamono": {
-    "commit": "6b61e9eba20ed326afe9f7b50dea06f9ca99337c",
+    "commit": "ab26d9e8551b773eb7048e62e7f5a64265e1799d",
     "package": "fontpkg-cascadia-mono",
     "path": "ofl/cascadiamono",
     "published": false,
