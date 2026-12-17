@@ -1032,7 +1032,7 @@
     "commit": "d042d9f02a722939228fde4252ee16f0168479b2",
     "package": "fontpkg-bad-script",
     "path": "ofl/badscript",
-    "published": false,
+    "published": true,
     "version": "2.000"
   },
   "bahiana": {
@@ -6114,7 +6114,7 @@
     "commit": "7b97aaaca142f3eeccb6d037f6dbd8720f380572",
     "package": "fontpkg-michroma",
     "path": "ofl/michroma",
-    "published": false,
+    "published": true,
     "version": "1.100"
   },
   "micro5": {
@@ -7241,7 +7241,7 @@
     "commit": "cbfb441d3051256ad86d48e38094abd205d8a418",
     "package": "fontpkg-noto-sans-malayalam",
     "path": "ofl/notosansmalayalam",
-    "published": false,
+    "published": true,
     "version": "2.104"
   },
   "notosansmandaic": {
@@ -7892,7 +7892,7 @@
     "commit": "64a5f13a83e3482314c3f326a0e8794dba94f42b",
     "package": "fontpkg-noto-serif-display",
     "path": "ofl/notoserifdisplay",
-    "published": false,
+    "published": true,
     "version": "2.003"
   },
   "notoserifdivesakuru": {
