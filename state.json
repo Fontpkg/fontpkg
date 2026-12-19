@@ -2530,7 +2530,7 @@
     "commit": "fc09fd3dbb211df7b85ea9cbdec8c46b55280dd7",
     "package": "fontpkg-cousine",
     "path": "ofl/cousine",
-    "published": false,
+    "published": true,
     "version": "1.241"
   },
   "coustard": {
@@ -4217,7 +4217,7 @@
     "commit": "ed67ba7b83530a7256f91128fb4ac06ba338151f",
     "package": "fontpkg-hind-vadodara",
     "path": "ofl/hindvadodara",
-    "published": false,
+    "published": true,
     "version": "1.001"
   },
   "holtwoodonesc": {
@@ -10559,7 +10559,7 @@
     "commit": "7cbb40e7aef92e2dfaab1ad1d57c4eee7cc19152",
     "package": "fontpkg-saira-extra-condensed",
     "path": "ofl/sairaextracondensed",
-    "published": false,
+    "published": true,
     "version": "0.072"
   },
   "sairasemicondensed": {
@@ -12099,7 +12099,7 @@
     "commit": "aad8d0e50a47d2aac6c896168d981ce8ed8c317a",
     "package": "fontpkg-vidaloka",
     "path": "ofl/vidaloka",
-    "published": false,
+    "published": true,
     "version": "1.011"
   },
   "viga": {
