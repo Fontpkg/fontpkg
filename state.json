@@ -87,7 +87,7 @@
     "commit": "31a06e8439898170e42bd92be1135df3af574fb6",
     "package": "fontpkg-afacad",
     "path": "ofl/afacad",
-    "published": false,
+    "published": true,
     "version": "1.000"
   },
   "afacadflux": {
@@ -3349,7 +3349,7 @@
     "commit": "041db05604390561df3f39bcc16e61e31a45393f",
     "package": "fontpkg-fira-mono",
     "path": "ofl/firamono",
-    "published": false,
+    "published": true,
     "version": "3.206"
   },
   "firasans": {
@@ -4252,7 +4252,7 @@
     "commit": "74d6b19fd0e9d8a26b7b2863fca938f50ca323ff",
     "package": "fontpkg-host-grotesk",
     "path": "ofl/hostgrotesk",
-    "published": false,
+    "published": true,
     "version": "1.003"
   },
   "hubballi": {
@@ -8452,7 +8452,7 @@
     "commit": "d01c929644813df1a8a7bd8d1f59a95494227f09",
     "package": "fontpkg-palanquin",
     "path": "ofl/palanquin",
-    "published": false,
+    "published": true,
     "version": "1.001"
   },
   "palanquindark": {
