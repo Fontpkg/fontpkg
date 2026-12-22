@@ -276,7 +276,7 @@
     "commit": "71bc2d3bf6f4862e30cd164fadc45753c98b865e",
     "package": "fontpkg-alice",
     "path": "ofl/alice",
-    "published": false,
+    "published": true,
     "version": "2.003"
   },
   "alienblock": {
@@ -983,7 +983,7 @@
     "commit": "cdf7d5fd47480648a8ba826e41e66edda8ee7a2f",
     "package": "fontpkg-averia-serif-libre",
     "path": "ofl/averiaseriflibre",
-    "published": false,
+    "published": true,
     "version": "1.002"
   },
   "azeretmono": {
@@ -1354,7 +1354,7 @@
     "commit": "26ff4f3893b338b5927874bdde4c82d042e51884",
     "package": "fontpkg-besley",
     "path": "ofl/besley",
-    "published": false,
+    "published": true,
     "version": "2.001"
   },
   "betaniapatmos": {
@@ -4231,7 +4231,7 @@
     "commit": "c3cfeb42c4ba7a266759fe6c6ed7b72b6f453c91",
     "package": "fontpkg-homemade-apple",
     "path": "apache/homemadeapple",
-    "published": false,
+    "published": true,
     "version": "1.001"
   },
   "homenaje": {
