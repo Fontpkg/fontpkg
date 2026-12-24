@@ -521,7 +521,7 @@
     "commit": "1e19bd1f2aede11a5c8e94907773ea992a2e0d59",
     "package": "fontpkg-andika",
     "path": "ofl/andika",
-    "published": false,
+    "published": true,
     "version": "6.101"
   },
   "anekbangla": {
@@ -710,7 +710,7 @@
     "commit": "30953eead42ff8c6e3e56cdd5c3f9ea83cfc9dce",
     "package": "fontpkg-architects-daughter",
     "path": "ofl/architectsdaughter",
-    "published": false,
+    "published": true,
     "version": "1.003"
   },
   "archivo": {
@@ -2600,7 +2600,7 @@
     "commit": "31c1786ddf8ffd11330b1f580da60c533f10a3da",
     "package": "fontpkg-cuprum",
     "path": "ofl/cuprum",
-    "published": false,
+    "published": true,
     "version": "3.000"
   },
   "cutive": {
@@ -6457,7 +6457,7 @@
     "commit": "d701e534980d398d6bba1dd36d319b705d99ca56",
     "package": "fontpkg-mr-dafoe",
     "path": "ofl/mrdafoe",
-    "published": false,
+    "published": true,
     "version": "1.000"
   },
   "mrdehaviland": {
