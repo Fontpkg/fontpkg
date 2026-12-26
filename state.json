@@ -689,7 +689,7 @@
     "commit": "571d9cd1236fa0108f11d0d1a7e54666bdc416fa",
     "package": "fontpkg-arapey",
     "path": "ofl/arapey",
-    "published": false,
+    "published": true,
     "version": "1.002"
   },
   "arbutus": {
@@ -1627,7 +1627,7 @@
     "commit": "026c76f486ba296c37232f8b912198690cfd6408",
     "package": "fontpkg-blinker",
     "path": "ofl/blinker",
-    "published": false,
+    "published": true,
     "version": "1.015"
   },
   "bodonimoda": {
@@ -6289,7 +6289,7 @@
     "commit": "c03d8ec9e7f6a2b3674ba37524a93960759772cd",
     "package": "fontpkg-monda",
     "path": "ofl/monda",
-    "published": false,
+    "published": true,
     "version": "2.200"
   },
   "monofett": {
@@ -12022,7 +12022,7 @@
     "commit": "b311e6d239ec1e2cd4ff3fa551ea311e98b63c5f",
     "package": "fontpkg-varela",
     "path": "ofl/varela",
-    "published": false,
+    "published": true,
     "version": "1.000"
   },
   "varelaround": {
