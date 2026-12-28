@@ -1921,7 +1921,7 @@
     "commit": "eac7d9250a8a053fd624d09ed624a149fd008a46",
     "package": "fontpkg-calistoga",
     "path": "ofl/calistoga",
-    "published": false,
+    "published": true,
     "version": "1.010"
   },
   "calligraffitti": {
@@ -3874,7 +3874,7 @@
     "commit": "19dd31863ba0b92f9614d16aaf1367d6138db7c2",
     "package": "fontpkg-gochi-hand",
     "path": "ofl/gochihand",
-    "published": false,
+    "published": true,
     "version": "1.000"
   },
   "goldman": {
@@ -5771,7 +5771,7 @@
     "commit": "a3549b8ec5f64c40f72f42a23a09a4a8fff9cf75",
     "package": "fontpkg-mada",
     "path": "ofl/mada",
-    "published": false,
+    "published": true,
     "version": "1.500"
   },
   "madimione": {
@@ -10006,7 +10006,7 @@
     "commit": "630b4f5fb72a037b93b5ed39e3f5768dfd738c93",
     "package": "fontpkg-reddit-sans",
     "path": "ofl/redditsans",
-    "published": false,
+    "published": true,
     "version": "1.014"
   },
   "redditsanscondensed": {
