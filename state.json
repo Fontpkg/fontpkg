@@ -2656,7 +2656,7 @@
     "commit": "5ef9320b43c0ea304473194eaa07f0837deb1f9a",
     "package": "fontpkg-darker-grotesque",
     "path": "ofl/darkergrotesque",
-    "published": false,
+    "published": true,
     "version": "1.000"
   },
   "datatype": {
@@ -6471,7 +6471,7 @@
     "commit": "b3d61ed80bc9f9a7c385d28f3a5d83460043ab4b",
     "package": "fontpkg-mrs-saint-delafield",
     "path": "ofl/mrssaintdelafield",
-    "published": false,
+    "published": true,
     "version": "1.000"
   },
   "mrssheppards": {
@@ -9838,7 +9838,7 @@
     "commit": "70da2c5a97f26605fe8ea39b66fce2b5ebec1237",
     "package": "fontpkg-racing-sans-one",
     "path": "ofl/racingsansone",
-    "published": false,
+    "published": true,
     "version": "1.001"
   },
   "radiocanada": {
@@ -11511,7 +11511,7 @@
     "commit": "bc6f8b9ce90d1df5420a73f8b31477473f639b0b",
     "package": "fontpkg-syncopate",
     "path": "apache/syncopate",
-    "published": false,
+    "published": true,
     "version": "1.001"
   },
   "syne": {
