@@ -3370,7 +3370,7 @@
     "commit": "61e83e9f3b6f40223a2d8a696cb7b343a90cfeeb",
     "package": "fontpkg-fira-sans-extra-condensed",
     "path": "ofl/firasansextracondensed",
-    "published": false,
+    "published": true,
     "version": "4.203"
   },
   "fjallaone": {
@@ -3587,7 +3587,7 @@
     "commit": "b3be2fe8a1e51bd3a1d493d36ce0f93caf91a2e9",
     "package": "fontpkg-gabarito",
     "path": "ofl/gabarito",
-    "published": false,
+    "published": true,
     "version": "1.000"
   },
   "gabriela": {
@@ -6282,7 +6282,7 @@
     "commit": "10457a45687506224eab61edb3dbb6c69bd56b6c",
     "package": "fontpkg-mona-sans",
     "path": "ofl/monasans",
-    "published": false,
+    "published": true,
     "version": "2.000"
   },
   "monda": {
@@ -11609,7 +11609,7 @@
     "commit": "819b85966cec09594a1a5126916a78794edf9557",
     "package": "fontpkg-taviraj",
     "path": "ofl/taviraj",
-    "published": false,
+    "published": true,
     "version": "1.001"
   },
   "teachers": {
