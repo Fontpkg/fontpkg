@@ -1872,7 +1872,7 @@
     "commit": "fd169664a7ab280c7e4be0482ff16ed3fb1afc7c",
     "package": "fontpkg-cabin-condensed",
     "path": "ofl/cabincondensed",
-    "published": false,
+    "published": true,
     "version": "2.200"
   },
   "cabinsketch": {
@@ -2894,7 +2894,7 @@
     "commit": "0274c6ce5b6d7ff10713ca66bd5cb227702b3c65",
     "package": "fontpkg-economica",
     "path": "ofl/economica",
-    "published": false,
+    "published": true,
     "version": "1.101"
   },
   "eczar": {
@@ -5512,7 +5512,7 @@
     "commit": "31ada5d28b19a50626a23cbd03a9c7a75cc20dfe",
     "package": "fontpkg-libre-bodoni",
     "path": "ofl/librebodoni",
-    "published": false,
+    "published": true,
     "version": "2.005"
   },
   "librecaslondisplay": {
@@ -11931,7 +11931,7 @@
     "commit": "7d55bdfc0afe19b3effe3614cfa937cc4ccc4d89",
     "package": "fontpkg-ultra",
     "path": "apache/ultra",
-    "published": false,
+    "published": true,
     "version": "1.001"
   },
   "unbounded": {
